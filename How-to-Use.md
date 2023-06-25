@@ -36,7 +36,7 @@ There are two main problems that the server could be happening. Lets go over the
 
 Some servers require older or newer versions of java, and you might not have the right version for the server. When you start it, it should give you an error about the java version. If it's too fast, put pause for windows or read for linux/mac a line after your java line to pause the program after it is done. See what version it is, and either go install it and modify your start file to point to the right java. Search up where to find the java file on your computer and just put the directory in your start file like this:
 
-point to java example: `"C:\poopy\blahblah\javaversionthing\java.exe" -Xmx4G -jar server.jar"
+point to java example: `"C:\poopy\blahblah\javaversionthing\java.exe" -Xmx4G -jar server.jar"`
 
 If you didn't have java installed, you should just be able to put `java` instead of the long directory if you just have one version of java you just installed.
 
