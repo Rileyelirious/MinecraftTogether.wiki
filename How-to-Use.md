@@ -27,3 +27,19 @@ executable tunneler windows: `start playit-0.9.3-signed.exe`
 If you are on linux or mac, follow those instructions and use this line instead in a .sh.
 
 executable tunneler linux/mac: `./playit-0.9.3`
+
+### Still Not Working?
+
+If your server is still not working and even the server setup wizard failed you, this should help you.
+
+There are two main problems that the server could be happening. Lets go over the first one, java version mismatch.
+
+Some servers require older or newer versions of java, and you might not have the right version for the server. When you start it, it should give you an error about the java version. If it's too fast, put pause for windows or read for linux/mac a line after your java line to pause the program after it is done. See what version it is, and either go install it and modify your start file to point to the right java. Search up where to find the java file on your computer and just put the directory in your start file like this:
+
+point to java example: `"C:\poopy\blahblah\javaversionthing\java.exe" -Xmx4G -jar server.jar"
+
+If you didn't have java installed, you should just be able to put `java` instead of the long directory if you just have one version of java you just installed.
+
+Now for the other problem, mod issues.
+
+If you are running a forge or fabric server, this one can come up pretty commonly. Look at the errors the server generates for a mod name that could be causing errors. Take the mod out that is being mentioned in errors and see if that helps. If it doesn't, check if there is a mod dependency you haven't installed.
