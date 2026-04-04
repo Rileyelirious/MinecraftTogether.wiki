@@ -1,3 +1,8 @@
+# Deprecated
+This is for older versions of MinecraftTogether before V3. This will be rewritten at a future point in time.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
 Before you use MinecraftTogether, there is a couple things to do or keep in mind to prevent errors from occurring.
 
 ### Server Management
